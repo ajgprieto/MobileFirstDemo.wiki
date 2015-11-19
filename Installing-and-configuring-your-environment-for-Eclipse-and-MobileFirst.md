@@ -32,7 +32,7 @@
   * After it finished downloading, drag the jar file into the server -> lib folder for later use
 
 * ### Run your MobileFirstProject
-  * Expand your project in Project Explorer
+  * In Eclipse, expand your project in Project Explorer.
   * In the apps folder, right click the file with your project name (MobileFirstDemoApp)
     * Run As -> Run on Mobile First Development Server
   * On the top level, right click the project (MobileFirstDemoProject)
