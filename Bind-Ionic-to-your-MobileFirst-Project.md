@@ -4,6 +4,7 @@
   * In the ```www``` folder, copy over all of the folders and files into the common package
   * In the ```apps/MobileFirstDemoApp/common/js``` package, create a ```wlInit.js``` file
     * Copy paste code into file
+      * <a href="https://raw.githubusercontent.com/ajgprieto/MobileFirstDemo/master/MobileFirstDemo/apps/MobileFirstDemo/common/js/wlInit.js">wlInit.js</a>
   * Open the index.html
     * Remove ```ng-app="starter"``` from the body tag
     * Delete the following lines related to Cordova  
