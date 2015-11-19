@@ -32,6 +32,7 @@
           * <a href="https://raw.githubusercontent.com/ajgprieto/MobileFirstDemo/master/MobileFirstDemo/apps/MobileFirstDemo/common/views/home/home.html">home.html</a>
   * Modify the app.js file
     * Copy and paste
+      * [app.js](https://github.com/ajgprieto/MobileFirstDemo/blob/master/MobileFirstDemo/apps/MobileFirstDemo/common/js/app.js)
   * Modify the style.css file
     * Add 
     ```css    
