@@ -26,7 +26,6 @@
   * You can output to any field inside ```{{<variable name>}}``` in your html file
     * (IE: ```<div class=”errorMsg”>{{errorMsg}}</div>```)
   * Calling the adapter happens inside the js function by writing: 
-    * 
     ```html
     var invocationData = {
       adapter : ‘<adapter name>’, 
