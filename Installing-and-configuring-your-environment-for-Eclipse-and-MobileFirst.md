@@ -29,7 +29,7 @@
   * If this all sounds like Swahili or some foreign language, don't worry about it.  It's not super important to understand (especially for the practice example since that uses REST and not SOAP but might as well do this now so everything is ready to go).
   * [http://search.maven.org/#artifactdetails%7Ccom.google.code.gson%7Cgson%7C2.4%7Cjar](http://search.maven.org/#artifactdetails%7Ccom.google.code.gson%7Cgson%7C2.4%7Cjar)
   * Click gson-2.4.jar
-  * After it finished downloading, drag the jar file into the server -> lib folder for later use
+  * After it finished downloading, drag the jar file into the MobileFirstDemoProject/server/lib folder for later use
 
 * ### Run your MobileFirstProject
   * In Eclipse, expand your project in Project Explorer.
