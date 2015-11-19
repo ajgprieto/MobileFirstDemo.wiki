@@ -35,9 +35,8 @@
       parameters : [<list of comma separated parameters>]
     }
     ```
-    * 
 
-    ```js
+    *    ```js
     WL.Client.invokeProcedure(invokeProcedure(invocationData, {
       onSuccess : function() {<Your success code here>}, 
       onFailure : function() {<Your failure code here>}
