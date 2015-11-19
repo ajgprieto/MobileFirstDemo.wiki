@@ -37,3 +37,6 @@
     * Run As -> Run on Mobile First Development Server
   * On the top level, right click the project (MobileFirstDemoProject)
     * Open Mobile first console
+
+Next Step:
+[Install Node JS, Ionic and Angular](https://github.com/ajgprieto/MobileFirstDemo/wiki/Install-Node-JS,-Ionic-and-Angular)
