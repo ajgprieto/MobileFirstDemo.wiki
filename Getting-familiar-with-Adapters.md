@@ -26,7 +26,6 @@
   * You can output to any field inside ```{{<variable name>}}``` in your html file
     * (IE: ```<div class=”errorMsg”>{{errorMsg}}</div>```)
   * Calling the adapter happens inside the js function by writing: 
-    *
     
     ```js
     var invocationData = {
@@ -37,8 +36,9 @@
     ```
 
     ```js
-    WL.Client.invokeProcedure(invokeProcedure(invocationData, {
+    WL.Client.invokeProcedure(invocationData, {
       onSuccess : function() {<Your success code here>}, 
       onFailure : function() {<Your failure code here>}
+    });
     ```
       * On success and on failure are always needed when calling an adapter
