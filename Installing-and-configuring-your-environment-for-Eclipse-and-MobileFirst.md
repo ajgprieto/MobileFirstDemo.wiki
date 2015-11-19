@@ -33,7 +33,7 @@
 
 * ### Run your MobileFirstProject
   * In Eclipse, expand your project in Project Explorer.
-  * In the apps folder, right click the file with your project name (MobileFirstDemoApp)
+  * In the apps folder, right click the folder with your project name (MobileFirstDemoApp)
     * Run As -> Run on Mobile First Development Server
   * On the top level, right click the project (MobileFirstDemoProject)
     * Open Mobile first console
