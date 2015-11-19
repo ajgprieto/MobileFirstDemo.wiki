@@ -26,7 +26,7 @@
   * Create a home folder in ```apps/MobileFirstDemoApp/common/js package```
     * Create a ```home-controller.js``` and ```home-module.js``` file
       * Controller controls your UI logic
-      * A module is used to organize multiple controllers.  This is used to keep things clean and also to control the scope of variables so they can only be accessed from the modules they are a part of.
+      * A module is used to organize multiple controllers.  This is used to keep things clean and also to control the scope of variables, objects and functions so they can only be accessed from the modules they are a part of.
       * Copy and paste the contents from the following files (Yay! You’re learning!)
         * <a href="https://raw.githubusercontent.com/ajgprieto/MobileFirstDemo/master/MobileFirstDemo/apps/MobileFirstDemo/common/js/home/home-module.js">home-module.js</a>
         * <a href="https://raw.githubusercontent.com/ajgprieto/MobileFirstDemo/master/MobileFirstDemo/apps/MobileFirstDemo/common/js/home/home-controller.js">home-controller.js</a>
