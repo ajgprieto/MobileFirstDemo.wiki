@@ -2,7 +2,7 @@
   * https://eclipse.org/downloads
   * Download eclipse IDE for Java EE Developers
   * Extract zip to any location
-  * Run Eclipse.exe and on first run, select a location for your workspace
+  * Run Eclipse.exe and on first run, select a location for your workspace (If you already have a workspace, you may want to create a new one specifically for MobileFirst projects).
 
 * ### //TODO: Possibly add info for changing the ini file of eclipse
 
