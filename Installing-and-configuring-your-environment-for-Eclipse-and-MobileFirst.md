@@ -2,9 +2,10 @@
   * https://eclipse.org/downloads
   * Download eclipse IDE for Java EE Developers
   * Extract zip to any location
+  * Open eclipse.ini in notepad++ or sublime
+    * modify the ```-Xms``` field to be ```-Xms1024m```
+    * modify the ```-Xmx``` field to be ```-Xmx2048m```
   * Run Eclipse.exe and on first run, select a location for your workspace (If you already have a workspace, you may want to create a new one specifically for MobileFirst projects).
-
-* ### //TODO: Possibly add info for changing the ini file of eclipse
 
 * ### Install Mobile First into Eclipse Workspace
   * [https://marketplace.eclipse.org/content/ibm-mobilefirst-platform-studio](https://marketplace.eclipse.org/content/ibm-mobilefirst-platform-studio) 
