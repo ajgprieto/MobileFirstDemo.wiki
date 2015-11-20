@@ -9,10 +9,10 @@
   * Right click the adapters package and select new -> MobileFirst Adapter.
   * In the popup, 
     * under Adapter type: select HTTP Adapter
-    * Name your adapter something cool (like ```coolBeansAdapter``` or something)
+    * Name your adapter something cool (like ```CoolBeansAdapter``` or something)
     * Check the box for Create procedures for offline JSONStore
       * Name your methods something cool like (```getCucumber```)
-    * This should create two files (one .js and one .xml)
+    * This should create two files (one ```CoolBeansAdapter-impl.js``` and one ```CoolBeansAdapter.xml```)
   * In the .js file, change each path to the correct path for the webservice you are calling (so if your path is ```services.groupkt.com/country/get/all```, your path is everything after .com).
   * In the .xml file, change the domain to be everything up to the extension (so in this example ```services.grouptk.com```).
   * Now you can test by right clicking your service and selecting Run As -> deploy MobileFirst Adapter.
@@ -22,15 +22,15 @@
   * Create a js file (```apps/demo/common/js```)
   * Create a function (IE: ```$scope.getUserName = function()```)
   * Inside this function, you have access to any field that is declared as ng-model in the html file by calling ```$scope.<variable name>```
-    * (IE: ```<input type=”number” ng-model=”number”>```)
+    * (IE: ```<input type="number" ng-model="number">```)
   * You can output to any field inside ```{{<variable name>}}``` in your html file
     * (IE: ```<div class=”errorMsg”>{{errorMsg}}</div>```)
   * Calling the adapter happens inside the js function by writing: 
     
     ```js
     var invocationData = {
-      adapter : ‘<adapter name>’, 
-      procedure : ‘<adapter function name>’, 
+      adapter : '<adapter name>', 
+      procedure : '<adapter function name>', 
       parameters : [<list of comma separated parameters>]
     }
     ```
