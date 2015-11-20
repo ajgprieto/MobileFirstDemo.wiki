@@ -18,7 +18,7 @@
     <script src="js/home/home-module.js"></script>
     <script src="js/home/home controller.js"></script>
     ```
-  * Create a ```routes.js``` file 
+  * Create a ```routes.js``` file in the js folder
     * The routes file allows you to map all of your views to a state (a state is the whole page that the user sees; a state can be made up of one view or multiple views.  Views are your html files)
     * Routes can also bind views to controllers (controllers do all the User Interface logic)
     * Copy and paste code into your new file:
