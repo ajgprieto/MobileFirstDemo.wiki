@@ -9,3 +9,8 @@
 * Check the box under Projects that says Import all existing projects after clone finishes
 * Click Finish
 * Profit!
+
+# Getting the newest code
+
+* Right click on project
+* Team -> Pull
