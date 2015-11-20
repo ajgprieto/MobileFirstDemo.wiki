@@ -11,7 +11,7 @@
     * under Adapter type: select HTTP Adapter
     * Name your adapter something cool (like ```coolBeansAdapter``` or something)
     * Check the box for Create procedures for offline JSONStore
-      * Name your methods something cool like (getCucumber)
+      * Name your methods something cool like (```getCucumber```)
     * This should create two files (one .js and one .xml)
   * In the .js file, change each path to the correct path for the webservice you are calling (so if your path is ```services.groupkt.com/country/get/all```, your path is everything after .com).
   * In the .xml file, change the domain to be everything up to the extension (so in this example ```services.grouptk.com```).
