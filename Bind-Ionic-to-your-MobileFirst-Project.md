@@ -4,6 +4,7 @@
   * In the ```www``` folder, copy over all of the folders and files into the ```common``` package of the MobileFirst project
     * At this point you can delete the Ionic project you just created (KILL IT WITH FIRE!)
   * In the ```apps/MobileFirstDemoApp/common/js``` package, create a ```wlInit.js``` file
+    * This file sets the initial state of the project.
     * Copy paste code into file
       * <a href="https://raw.githubusercontent.com/ajgprieto/MobileFirstDemo/master/MobileFirstDemo/apps/MobileFirstDemo/common/js/wlInit.js">wlInit.js</a>
   * Open the index.html
