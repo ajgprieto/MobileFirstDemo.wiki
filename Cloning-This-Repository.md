@@ -6,10 +6,6 @@
 * Go to the 'Git Repositories' view and right-click, and click 'Paste Repository Path or URI'
 * Click Next
 * Click Next
-* Click Finish
-* It will now show up in your 'Git Repositories' view
-* Right click, Import
-* Select 'Import as General Project```
-* Click Next
+* Check the box under Projects that says Import all existing projects after clone finishes
 * Click Finish
 * Profit!
