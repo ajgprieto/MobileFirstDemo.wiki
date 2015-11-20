@@ -6,4 +6,5 @@
 * <a href="http://ionicframework.com/">Ionic Framework</a>
 
 * <a href="https://angularjs.org/">Angular JS</a>
+  * <a href="http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro">Learn to build an application using Angular.js</a>
 
