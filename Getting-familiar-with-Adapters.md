@@ -14,7 +14,7 @@
       * Name your methods something cool like (```getCucumber```)
     * This should create two files (one ```CoolBeansAdapter-impl.js``` and one ```CoolBeansAdapter.xml```)
   * In the .js file, change each path to the correct path for the webservice you are calling (so if your path is ```services.groupkt.com/country/get/all```, your path is everything after .com).
-  * In the .xml file, change the domain to be everything up to the extension (so in this example ```services.grouptk.com```).
+  * In the .xml file, change the domain to be everything up to the extension (so in this example ```services.groupkt.com```).
   * Now you can test by right clicking your service and selecting Run As -> deploy MobileFirst Adapter.
   * Once the deploy has finished (which your console will tell you when that has happened) you right click the adapter again and select Run As -> Call MobileFirst Adapter
 
