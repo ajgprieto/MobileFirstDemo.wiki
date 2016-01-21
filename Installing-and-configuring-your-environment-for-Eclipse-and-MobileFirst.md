@@ -40,4 +40,4 @@
     * Open Mobile first console
 
 Next Step:
-[Install Node JS, Ionic and Angular](https://github.com/ajgprieto/MobileFirstDemo/wiki/Install-Node-JS,-Ionic-and-Angular)
+[Install Node JS, Ionic and Angular](https://github.com/ajgprieto/MobileFirstDemo/wiki/Install-Node-JS-and-set-up-Ionic)
