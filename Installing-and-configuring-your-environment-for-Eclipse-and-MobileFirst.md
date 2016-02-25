@@ -25,13 +25,6 @@
     * Choose project name
     * Choose any environment you wish to develop for (iPad for us)
 
-* ### Add GSON jar for converting XML to JSON strings
-  * A little background: The webservices that we will be eventually using for this project use SOAP, meaning that all data is returned as XML.  Javascript can only read JSON objects so we have to convert the XML using methods provided by GSON (GSON will return a JSON String which the adapters (later) will turn into a JSON Object).  
-  * If this all sounds like Swahili or some foreign language, don't worry about it.  It's not super important to understand (especially for the practice example since that uses REST and not SOAP but might as well do this now so everything is ready to go).
-  * [http://search.maven.org/#artifactdetails%7Ccom.google.code.gson%7Cgson%7C2.4%7Cjar](http://search.maven.org/#artifactdetails%7Ccom.google.code.gson%7Cgson%7C2.4%7Cjar)
-  * Click gson-2.4.jar
-  * After it finishes downloading, drag the jar file into the MobileFirstDemoProject/server/lib folder for later use
-
 * ### Run your MobileFirstProject
   * In Eclipse, expand your project in Project Explorer.
   * In the apps folder, right click the folder with your project name (MobileFirstDemoApp)
