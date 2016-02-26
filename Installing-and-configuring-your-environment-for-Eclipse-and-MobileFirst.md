@@ -5,6 +5,7 @@
   * Open eclipse.ini in notepad++ or sublime
     * modify the ```-Xms``` field to be ```-Xms1024m```
     * modify the ```-Xmx``` field to be ```-Xmx2048m```
+    * add -XVerify:none (if eclipse doesn't open, remove this line)
   * Run Eclipse.exe and on first run, select a location for your workspace (If you already have a workspace, you may want to create a new one specifically for MobileFirst projects).
 
 * ### Install Mobile First into Eclipse Workspace
